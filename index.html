@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Bryan's Webpage</h1>
+        
+        <!-- Welcome -->
+        <div id="welcome">
+            <div class="welcome-content">
+                <h2>Welcome to Bryan's Webpage!</h2>
+
+                <p>This page is a work in progress.</p>
+
+                 <button type="button" id="closeWelcome">
+                    Close
+                </button>
+            </div>
+        </div>
+
+
+        <!-- Dark Mode Toggle -->
+        <label for="darkModeToggle">Dark Mode:</label>
+        <input type="checkbox" id="darkModeToggle">
+
+        <!-- Navigation -->
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a> |
+            <a href="#featured">Featured Content</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! Welcome to my Webpage.
+                I am currently pursuing a Bachelor's
+                degree in AI and Machine Analytics.
+            </p>
+
+            <p>
+                I enjoy playing Games, Sports,
+                Watching Youtube and Hanging
+                out with friends.
+            </p>
+
+            <h3>My Skills</h3>
+            <ul id="skillsList"></ul>
+        </section>
+
+
+        <!-- Featured Content Section -->
+        <section id="featured">
+            <h2>Featured Content</h2>
+
+            <!-- University Resources -->
+            <div id="universityResources"
+                 class="resource-card">
+
+                <h3>University Resources</h3>
+
+                <p>
+                    Explore ECPI University and
+                    its technology programs.
+                </p>
+
+                <a href="https://www.ecpi.edu/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ECPI University
+                </a>
+
+              
+            </div>
+
+            <!-- Personal Projects -->
+            <div id="personalProjects"
+                 class="resource-card">
+
+                <h3>Personal Projects</h3>
+
+                <p>
+                    Check out one of my web projects.
+                </p>
+
+                <a href="https://bryanrolleportfolio.com"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img
+                        class="project-image"
+                        src="portfolio_website.png"
+                        alt="Portfolio project"
+                        width="200">
+                </a>
+            </div>
+        </section>
+
+
+       
+        <!-- Projects Section -->
+        <section id="projects">
+                <h2>My Projects</h2>
+
+            <p>Here are some projects I have worked on.</p>
+
+          
+            <div id="projectsContainer"></div>
+        </section>
+
+
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <div class="form-field">
+                    <label for="name">Full Name:</label>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email Address:</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           required>
+                </div>
+
+                <div class="form-field">
+                    <label for="subject">Subject:</label>
+                    <input type="text"
+                           id="subject"
+                           name="subject"
+                           required>
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Message:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        required></textarea>
+                </div>
+
+                <button type="submit"
+                    id="submitButton"
+                    title="Click to send your message!">
+                    Submit
+                </button>
+
+                <p id="formStatus" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bryan's Webpage</p>
+    </footer>
+
+</body>
+</html>
