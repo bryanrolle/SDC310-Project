@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="products.js" defer></script>
+    <script src="forms.js" defer></script>
+</head>
+<body>
+    
+    <!--Checkout-->
+
+    <main>
+        <h1>Checkout</h1>
+        <p>Payment processing is not available yet. Do not enter a real card number.</p>
+
+
+
+
+        <section class="order-summary" aria-labelledby="order-heading">
+            <h2 id="order-heading">Order Summary</h2>
+            <p>Demo prices. Use GAMER10 for 10% off the order or GAMES15 for 15% off for the games only.</p>
+            <p id="cart-feedback" role="status"></p>
+            <ul id="cart-items"></ul>
+            <button type="button" id="clear-cart">Clear Cart</button>
+            <p>Subtotal: <strong id="subtotal">$0.00</strong></p>
+            <p>Discount: <strong id="discount">-$0.00</strong></p>
+            <p>Total: <strong id="total">$0.00</strong></p>
+            <p id="coupon-status" role="status"></p>
+        </section>
+
+        <section id="order-confirmation" class="order-summary" hidden aria-live="polite"></section>
+
+        <form class="checkout-form" id="checkout-form" novalidate>
+
+             <fieldset>
+                <legend>Shipping Information</legend>
+
+                <label for="shipping-name">Full Name *</label>
+                <input type="text" id="shipping-name" name="shipping-name"
+                       autocomplete="shipping name" required>
+
+                <label for="street-address">Street Address *</label>
+                <input type="text" id="street-address" name="street-address"
+                       autocomplete="shipping street-address" required>
+
+                <label for="city">City *</label>
+                <input type="text" id="city" name="city"
+                       autocomplete="shipping address-level2" required>
+
+                <label for="state">State *</label>
+                <input type="text" id="state" name="state"
+                       autocomplete="shipping address-level1" required>
+
+                <label for="zip-code">ZIP Code *</label>
+                <input type="text" id="zip-code" name="zip-code" inputmode="numeric"
+                       autocomplete="shipping postal-code"
+                       pattern="[0-9]{5}(-[0-9]{4})?" required
+                       title="Enter a 5-digit ZIP code or ZIP+4">
+
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone"
+                       autocomplete="shipping tel" required>
+            </fieldset>
+
+
+             <fieldset>
+               <legend>Payment Information</legend>
+
+
+            <label for="cardholder-name">Cardholder Name *</label>
+            <input type="text" id="cardholder-name" name="cardholder-name"
+                   autocomplete="cc-name" required>
+
+            <label for="card-number">Credit Card Number *</label>
+            <input type="text" id="card-number" name="card-number"
+                   inputmode="numeric" autocomplete="cc-number"
+                   pattern="[0-9 ]{13,23}" required
+                   title="Enter 13 to 19 digits; spaces are allowed">
+
+            <label for="expiration-date">Expiration Date *</label>
+            <input type="month" id="expiration-date" name="expiration-date"
+                   autocomplete="cc-exp" required>
+
+            <label for="security-code">Security Code *</label>
+            <input type="text" id="security-code" name="security-code"
+                   inputmode="numeric" autocomplete="cc-csc"
+                   pattern="[0-9]{3,4}" required
+                   title="Enter the 3 or 4 digit security code">
+
+            <label for="coupon-code">Coupon Code</label>
+            <input type="text" id="coupon-code" name="coupon-code" autocomplete="off">
+            <button type="button" id="apply-coupon">Apply Coupon</button>
+
+            <button type="submit">Place Demo Order</button>
+            <p id="checkout-status" role="status"></p>
+            </fieldset>
+        </form>
+    </main>
+
+</body>
+</html>

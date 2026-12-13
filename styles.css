@@ -1,0 +1,179 @@
+@charset "UTF-8";
+
+ 
+
+html {
+    background: #000;
+    scrollbar-color: #00e5ff #111;
+    scrollbar-width: thin;
+}
+
+html::-webkit-scrollbar {
+    width: 12px;
+}
+
+html::-webkit-scrollbar-track {
+    background: #111;
+}
+
+html::-webkit-scrollbar-thumb {
+    background: #00e5ff;
+    border-radius: 8px;
+}
+
+body {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    box-sizing: border-box;
+    background: #000;
+    color: #fff;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.product-grid section {
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+.product-grid img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 800px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact-form,
+.checkout-form {
+    display: grid;
+    gap: 12px;
+    max-width: 600px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.checkout-form input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 6px;
+    background: #171717;
+    color: #fff;
+    font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.checkout-form input:focus {
+    outline: 2px solid #00e5ff;
+    outline-offset: 2px;
+}
+
+.contact-form button,
+.checkout-form button {
+    justify-self: start;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 6px;
+    background: #00e5ff;
+    color: #000;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.checkout-form fieldset {
+    display: grid;
+    gap: 12px;
+    min-width: 0;
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+.checkout-form legend {
+    padding: 0 8px;
+    color: #00e5ff;
+    font-weight: bold;
+}
+
+.product-grid button,
+.checkout-form button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 6px;
+    background: #00e5ff;
+    color: #000;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.order-summary {
+    max-width: 600px;
+    margin-bottom: 24px;
+    padding: 16px 20px;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+.order-summary a,
+body > p a {
+    color: #00e5ff;
+}
+
+.contact-form [aria-invalid="true"],
+.checkout-form [aria-invalid="true"] {
+    border-color: #ff6b6b;
+}
+.shopping-cart {
+    margin-top: 32px;
+    padding: 20px;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+.shopping-cart ul, .order-summary ul { padding-left: 20px; }
+.shopping-cart li, .order-summary li { margin-bottom: 18px; }
+.shopping-cart button, .order-summary button {
+    padding: 10px 16px;
+    margin: 4px;
+    border: 0;
+    border-radius: 6px;
+    background: #00e5ff;
+    color: #000;
+    font: inherit;
+    cursor: pointer;
+}
+.shopping-cart input, .order-summary input {
+    width: 70px;
+    padding: 8px;
+    margin: 0 8px;
+    background: #171717;
+    color: #fff;
+    border: 1px solid #777;
+    border-radius: 6px;
+    font: inherit;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button:focus-visible, a:focus-visible { outline: 2px solid #00e5ff; outline-offset: 3px; }
+[hidden] { display: none !important; }
