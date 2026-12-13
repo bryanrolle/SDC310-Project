@@ -5,7 +5,7 @@ SDC310 Project
 Bryan Rolle
 
 #Description
-Database Project using PHP and VSCode
+Project using HTML, CSS, and JavaScript to show and track products
 
 #Development 
-In Process 
+Finished 
